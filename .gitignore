@@ -2,7 +2,10 @@
 model/
 output/
 notebook/.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
 __pycache__/
 *.pyc
 .cache/
 wandb/
+.idea/
+.ipynb_checkpoints/
